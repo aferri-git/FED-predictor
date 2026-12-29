@@ -3,3 +3,13 @@ pandas
 
 # Tests
 pytest
+
+# Notebooks and plots
+ipykernel
+notebook
+matplotlib
+
+# Engine
+fredapi
+pyarrow
+python-dotenv
