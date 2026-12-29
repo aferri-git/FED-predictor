@@ -1,10 +1,9 @@
-# Command launchers 
+TESTS = tests
 
-TESTS = TESTS
+test:
+	pytest $(TESTS)
 
 install:
 	pip install --upgrade pip
 	pip install -r requirements.txt
-
-test:
-	@pytest -v test
+	pip install -e .
