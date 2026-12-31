@@ -13,3 +13,7 @@ matplotlib
 fredapi
 pyarrow
 python-dotenv
+
+# Date Scrapping
+requests
+beautifulsoup4
